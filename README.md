@@ -1,87 +1,96 @@
-Friend
+# Friend (v1 — MIT App Inventor)
 
-Your Personal Ai Companion App
+> **Your Personal AI Companion App** — Created by **Pranab Mukherjee**  
+> **Live Web App (Friend v2):** [friend-web.netlify.app](https://friend-web.netlify.app)
 
-Why I Built Friend❓
+### Why I Built Friend ❓
 
-Friend started as an experiment to create a lightweight Ai companion app using MIT App Inventor while learning app development and Ai interaction systems.
+Friend started as an experiment to create a lightweight AI companion app using **MIT App Inventor** while learning app development and AI interaction systems. Once it outgrew visual blocks, the project evolved into **Friend v2** (kept in a private repository during development) with a Python/FastAPI backend, PostgreSQL database, multi-provider AI routing, and a Flutter frontend.
 
-🧠 How Friend Works
+---
 
-1. User sends message
-2. Message processed through Ai model
-3. Response added to chat UI
-4. Chats stored locally using TinyDB
-5. Chat restored after reopening app
+### 🧠 How Friend v1 Works
 
-✨ Features
+1. User sends a message
+2. Message is processed through the AI model
+3. Response is added to the chat UI
+4. Chats are stored locally using **TinyDB**
+5. Chat history is restored after reopening the app
 
-- AI chatbot system
-- Chat memory using TinyDB
-- Text-To-Speech greeting message 
-- Persistent chats after reopening app
+---
+
+### ✨ v1 Features
+
+- AI chatbot system (`You` / `Friend` message flow)
+- Local chat memory using TinyDB
+- Text-to-Speech greeting & voice playback
+- Microphone input support
+- Persistent chats after reopening the app
 - Clear chat system
-- Modern chat UI  
+- Clean mobile chat UI & About screen
 
-📥 Downloads
+---
 
-v1.08 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.08/FRIEND_AI.apk)
+### 📥 v1 Downloads (MIT App Inventor APKs)
 
-v1.07 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.07/FRIEND_AI.apk)
+- **v1.08** *(Final v1 release)* — [Download FRIEND_AI.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.08/FRIEND_AI.apk)
+- **v1.07** — [Download FRIEND_AI.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.07/FRIEND_AI.apk)
+- **v1.06** — [Download FRIEND_AI.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.06/FRIEND_AI.apk)
+- **v1.05** — [Download FRIEND_AI.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.05/FRIEND_AI.apk)
+- **v1.04** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.04/Friend_Ai.apk)
+- **v1.03** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.03/Friend_Ai.apk)
+- **v1.02** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.02/Friend_Ai.apk)
+- **v1.01** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.01/Friend_Ai.apk)
 
-v1.06 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.06/FRIEND_AI.apk)
+---
 
-v1.05 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.05/FRIEND_AI.apk)
+### 📱 v1 Screenshots
 
-v1.04 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.04/Friend_Ai.apk)
-
-v1.03 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.03/Friend_Ai.apk)
-
-v1.02 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.02/Friend_Ai.apk)
-
-v1.01 | (https://github.com/Pranab-dev/friend-ai/releases/download/v1.01/Friend_Ai.apk)
-
-📱 Screenshots
-
-## Main Chat Screen
+#### Main Chat Screen
 ![Main Chat](screenshots/chat.jpg)
 
-## About Screen
+#### About Screen
 ![About](screenshots/about.jpg)
 
-🧰 Built With
+---
 
-- MIT App Inventor
-- Android
-- Gemini API
-  
-🚧 Current Limitations
+### 🧰 Built With (v1 vs v2)
+
+| Layer | Friend v1 (This Repo) | Friend v2 (Private Repo / Live Web) |
+| :--- | :--- | :--- |
+| **Frontend** | MIT App Inventor (Android) | Flutter (Web on Netlify + Android APK) |
+| **Backend** | Client-side blocks | Python, FastAPI, Uvicorn (Render) |
+| **Database & Memory** | Local TinyDB | PostgreSQL (Neon), SQLAlchemy, Alembic + AI long-term memory |
+| **AI Routing** | Single Gemini API integration | Multi-provider failover (Groq, Gemini, NVIDIA NIM, OpenRouter) + SSE streaming |
+| **Accounts & Safety** | Single local device | Email/OTP auth, guest conversations, DPDP compliance, moderation & `/backend-admin` |
+
+---
+
+### 🚧 v1 Limitations
 
 - Free API plan limits
-- Limited tools in MIT App Inventor
-- Experimental memory systems.
+- Visual block constraints in MIT App Inventor
+- Local-only experimental memory (`TinyDB`)
 
-⚠️ Known Issues
+---
 
-- Currently None (as of v1.08 in my testing, but if you find any make sure to post an issue or pull request)
+### ⚠️ Known Issues (v1)
 
-🚀 Roadmap
+- None tracked as of `v1.08` testing (feel free to open an issue if you test an older APK).
 
-- [ ] Better Ai memory
-- [ ] Media/file support
-- [ ] Ai image generation
-- [ ] Improved formatting
-- [ ] Better UI animations
+---
 
-📜 Changelog
+### 🚀 Evolution to Friend v2 (Completed Milestones)
 
-See:
-"CHANGELOG.md"
+Early ideas from the v1 roadmap have been built out in **Friend v2** (private source repository, live at [friend-web.netlify.app](https://friend-web.netlify.app)):
+- [x] Persistent cloud AI memory with automatic extraction & Settings management
+- [x] Rich Markdown rendering, syntax-highlighted code blocks, and adaptive 4-tier responsive UI (Mobile, Tablet, Laptop, Computer)
+- [x] Multi-provider AI routing with automatic failover and response modes (`Auto`, `Productive`, `Friendly`, `Deep Dive`)
+- [x] Real-time SSE token streaming with `Stop Generation` and `Answer Now` controls
+- [x] Full authentication (username/email + password, email OTP, persistent reload sessions) and multi-conversation guest mode
 
-📌 Status
+---
 
-Currently in active development.
+### 📜 Changelog
 
-Latest stable version:
-
-«v1.08»
+See [`CHANGELOG.md`](CHANGELOG.md) for v1 version history.
