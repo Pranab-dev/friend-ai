@@ -24,6 +24,20 @@ Grab the latest installers and `SHA256SUMS.txt` from **[GitHub Releases (Latest)
 
 ---
 
+## 📸 Screenshots (Friend v2)
+
+<p align="center">
+  <img src="screenshots/v2-chat.png" alt="Friend v2 Main Chat" width="46%" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/v2-settings.png" alt="Friend v2 Settings" width="46%" />
+</p>
+
+<p align="center">
+  <sub><strong>Left:</strong> Main Chat &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Right:</strong> Settings</sub>
+</p>
+
+---
+
 ## ⚠️ Important Platform & Security Warnings (Read Before Installing)
 
 Friend is an independent student-built project and **does not use paid Apple/Microsoft code-signing certificates or app store distribution yet**. Because of this, your operating system will show standard "unknown publisher" or sideload prompts. You can verify every download's integrity against **`SHA256SUMS.txt`** on the release page.
@@ -129,11 +143,16 @@ Friend began as a lightweight Android companion built with MIT App Inventor whil
 - **v1.01** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.01/Friend_Ai.apk)
 
 ### v1 Screenshots
-#### Main Chat Screen
-![Main Chat](screenshots/chat.jpg)
 
-#### About Screen
-![About](screenshots/about.jpg)
+<p align="center">
+  <img src="screenshots/chat.jpg" alt="Friend v1 Main Chat" width="38%" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/about.jpg" alt="Friend v1 About Screen" width="38%" />
+</p>
+
+<p align="center">
+  <sub><strong>Left:</strong> Main Chat Screen &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Right:</strong> About Screen</sub>
+</p>
 
 </details>
 
