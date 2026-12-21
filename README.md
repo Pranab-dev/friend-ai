@@ -24,7 +24,7 @@ Grab the latest installers and `SHA256SUMS.txt` from **[GitHub Releases (Latest)
 
 ## 📸 Screenshots (Friend v2)
 
-| Main Chat | Settings |
+| Main Chat | Settings (First half) |
 | :---: | :---: |
 | <img src="screenshots/v2-chat.png" alt="Friend v2 Main Chat" width="260" /> | <img src="screenshots/v2-settings.png" alt="Friend v2 Settings" width="260" /> |
 
