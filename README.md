@@ -74,8 +74,8 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 - **Live Web Search & Public URL Reading:** Searches the live web and reads public websites and public GitHub repositories/files with clickable source domain pills.
 - **Long-Term Memory & Silent Custom Instructions:** Remembers useful context automatically (manageable anytime in Settings with an *"Updated and saved memories"* badge) alongside private per-account Custom Instructions.
 - **Accounts, Guest Mode & Notifications:** Username/email login with OTP verification, permanent OTP-verified **Account Deletion**, multi-conversation **Guest Mode** (7-day auto-expiry), and an in-app broadcast notification bell (email alerts opt-in, OFF by default).
-- **In-App Support Tickets:** Two-way ticket threads in **Settings → Support** with deterministic ordering and email/IMAP bridge support.
-- **Adaptive Cross-Platform UI:** 4-tier responsive layout (Mobile, Tablet, Laptop, Computer), Light/Dark/System themes, Markdown rendering with per-code-block copy buttons, message regeneration, style feedback, and desktop keyboard shortcuts (`F2`, `Enter` / `Shift+Enter`).
+- **In-App Support Tickets:** Two-way ticket threads in **Settings → Support** with deterministic message ordering and Gmail/IMAP bridge support.
+- **Adaptive Cross-Platform UI:** 4-tier responsive layout (Mobile, Tablet, Laptop, Computer), Light/Dark/System themes, Markdown rendering with per-code-block copy buttons, message regeneration, style feedback, auto-titling on first message, randomized startup prompts, and desktop keyboard shortcuts (`F2`, `Enter` / `Shift+Enter`).
 
 ---
 
