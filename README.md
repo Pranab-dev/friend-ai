@@ -15,18 +15,26 @@ Grab the latest installers and `SHA256SUMS.txt` from **[GitHub Releases (Latest)
 
 | Platform | Package | Install / Run Notes |
 | :--- | :--- | :--- |
-| **Web (Recommended / Instant)** | [friend-web.netlify.app](https://friend-web.netlify.app) | Works in any modern browser with zero installation. |
+| **Web (Recommended / Instant)** | [friend-web.netlify.app](https://friend-web.netlify.app) | Works in any modern browser with zero installation. On iPhone/iPad, open in Safari → **Share → Add to Home Screen**. |
 | **Android** | `Friend-*-android.apk` | Sideload APK; permanently signed for in-place future updates. |
 | **Windows (x64)** | `Friend-*-windows-x64-setup.exe` | Standard Inno Setup installer; updates in-place cleanly. |
 | **macOS** | `Friend-*-macos.dmg` | Drag `Friend.app` to `/Applications` (see Gatekeeper note below). |
 | **Linux (x86_64)** | `Friend-*-linux-x86_64.AppImage` | Portable AppImage (see permissions & mic deps below). |
-| **iOS** | Pre-exhibition Xcode / IPA build | Not yet distributed on the Apple App Store. |
+| **iOS (Trial)** | `Friend-*-ios-trial-unsigned.ipa` | Unsigned sideload trial build (not on the App Store; see iOS notes below). |
 
 ---
 
 ## ⚠️ Important Platform & Security Warnings (Read Before Installing)
 
-Friend is an independent student-built project and **does not use paid Apple/Microsoft code-signing certificates or app store distribution yet**. Because of this, your operating system will show standard "unknown publisher" prompts. You can verify every download's integrity against **`SHA256SUMS.txt`** on the release page.
+Friend is an independent student-built project and **does not use paid Apple/Microsoft code-signing certificates or app store distribution yet**. Because of this, your operating system will show standard "unknown publisher" or sideload prompts. You can verify every download's integrity against **`SHA256SUMS.txt`** on the release page.
+
+### iOS (`ios-trial-unsigned.ipa`)
+- **Why Direct Tap-to-Install Fails:** This trial IPA is unsigned (no paid Apple Developer certificate), so iOS blocks installing it directly from Safari or the Files app.
+- **How to Sideload:**
+  1. Download `Friend-*-ios-trial-unsigned.ipa` from GitHub Releases.
+  2. Sideload it with **Sideloadly** (Windows/macOS), **AltStore**, or **SideStore** using an Apple ID.
+  3. On iPhone, enable **Settings → Privacy & Security → Developer Mode** (reboot if prompted), then trust the profile under **Settings → General → VPN & Device Management**.
+- **7-Day Lease & Limitations:** Free Apple ID sideloads expire every **7 days** and require re-signing. Background audio, push/local notifications, and iOS system integrations are experimental in trial builds—for zero-maintenance use, prefer the Safari PWA (`Add to Home Screen`).
 
 ### Windows (`windows-x64-setup.exe`)
 - **Microsoft Defender SmartScreen:** You may see *"Windows protected your PC."* Click **More info** → **Run anyway**.
@@ -66,6 +74,7 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 - **Live Web Search & Public URL Reading:** Searches the live web and reads public websites and public GitHub repositories/files with clickable source domain pills.
 - **Long-Term Memory & Silent Custom Instructions:** Remembers useful context automatically (manageable anytime in Settings with an *"Updated and saved memories"* badge) alongside private per-account Custom Instructions.
 - **Accounts, Guest Mode & Notifications:** Username/email login with OTP verification, permanent OTP-verified **Account Deletion**, multi-conversation **Guest Mode** (7-day auto-expiry), and an in-app broadcast notification bell (email alerts opt-in, OFF by default).
+- **In-App Support Tickets:** Two-way ticket threads in **Settings → Support** with deterministic ordering and email/IMAP bridge support.
 - **Adaptive Cross-Platform UI:** 4-tier responsive layout (Mobile, Tablet, Laptop, Computer), Light/Dark/System themes, Markdown rendering with per-code-block copy buttons, message regeneration, style feedback, and desktop keyboard shortcuts (`F2`, `Enter` / `Shift+Enter`).
 
 ---
@@ -85,7 +94,7 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 
 | Layer | Friend v1 (MIT App Inventor) | Friend v2 (Current) |
 | :--- | :--- | :--- |
-| **Frontend** | MIT App Inventor (Android only) | Flutter (Web PWA, Android, Windows, macOS, Linux, iOS) |
+| **Frontend** | MIT App Inventor (Android only) | Flutter (Web PWA, Android, Windows, macOS, Linux, iOS Trial) |
 | **Backend** | Client-side visual blocks | Python, FastAPI, Uvicorn (Render) |
 | **Database & Memory** | Local TinyDB | PostgreSQL (Neon), SQLAlchemy, Alembic + cloud AI memory |
 | **AI & Voice** | Single Gemini API + local blocks | Multi-provider LLM failover + backend Whisper/Gemini STT + live web search |
