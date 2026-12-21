@@ -113,11 +113,10 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 ---
 
 ## 🗺️ Roadmap
-
-[x] File Support (Photos, Camera, Files)
-[x] Live sessions with Friend
-[ ] Custom user profile pictures
-[ ] Google, Microsoft, and Apple OAuth sign-in options
+- [x] File Support (Photos, Camera, Files)
+- [x] Live sessions with Friend
+- [ ] Custom user profile pictures
+- [ ] Google, Microsoft, and Apple OAuth sign-in options
 
 ---
 
@@ -137,18 +136,6 @@ Friend began as a lightweight Android companion built with MIT App Inventor whil
 - **v1.03** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.03/Friend_Ai.apk)
 - **v1.02** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.02/Friend_Ai.apk)
 - **v1.01** — [Download Friend_Ai.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.01/Friend_Ai.apk)
-
-### v1 Screenshots
-
-<p align="center">
-  <img src="screenshots/chat.jpg" alt="Friend v1 Main Chat" width="38%" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="screenshots/about.jpg" alt="Friend v1 About Screen" width="38%" />
-</p>
-
-<p align="center">
-  <sub><strong>Left:</strong> Main Chat Screen &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Right:</strong> About Screen</sub>
-</p>
 
 </details>
 
