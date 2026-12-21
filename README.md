@@ -125,7 +125,7 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 Friend began as a lightweight Android companion built with MIT App Inventor while learning app development (`v1.01–v1.08`). It supported basic AI chat, local TinyDB persistence, text-to-speech, microphone input, and clear-chat controls.
 
 <details>
-<summary><strong>Expand Friend v1 Downloads (v1.01–v1.08 APKs) & Screenshots</strong></summary>
+<summary><strong>Expand Friend v1 Downloads (v1.01–v1.08 APKs)</strong></summary>
 
 ### v1 APK Archive
 - **v1.08** *(Final v1 release)* — [Download FRIEND_AI.apk](https://github.com/Pranab-dev/friend-ai/releases/download/v1.08/FRIEND_AI.apk)
