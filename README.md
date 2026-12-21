@@ -20,23 +20,19 @@ Grab the latest installers and `SHA256SUMS.txt` from **[GitHub Releases (Latest)
 | **Windows (x64)** | `Friend-*-windows-x64-setup.exe` | Standard Inno Setup installer; updates in-place cleanly. |
 | **macOS** | `Friend-*-macos.dmg` | Drag `Friend.app` to `/Applications` (see Gatekeeper note below). |
 | **Linux (x86_64)** | `Friend-*-linux-x86_64.AppImage` | Portable AppImage (see permissions & mic deps below). |
-| **iOS (Trial)** | `Friend-*-ios-trial-unsigned.ipa` | Unsigned sideload trial build (not on the App Store; see iOS notes below). |
-
----
+| **iOS (Trial)** | `Friend-*-ios-trial-unsigned.ipa` | Unsigned sideload trial build (not on the App Store; see iOS notes below). 
 
 ## 📸 Screenshots (Friend v2)
 
-<p align="center">
-  <img src="screenshots/v2-chat.png" alt="Friend v2 Main Chat" width="46%" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="screenshots/v2-settings.png" alt="Friend v2 Settings" width="46%" />
-</p>
+| Main Chat | Settings |
+| :---: | :---: |
+| <img src="screenshots/v2-chat.png" alt="Friend v2 Main Chat" width="260" /> | <img src="screenshots/v2-settings.png" alt="Friend v2 Settings" width="260" /> |
 
-<p align="center">
-  <sub><strong>Left:</strong> Main Chat &nbsp;&nbsp;|&nbsp;&nbsp; <strong>Right:</strong> Settings</sub>
-</p>
+### v1 Screenshots
 
----
+| Main Chat | About Screen |
+| :---: | :---: |
+| <img src="screenshots/chat.jpg" alt="Friend v1 Main Chat" width="220" /> | <img src="screenshots/about.jpg" alt="Friend v1 About Screen" width="220" /> |
 
 ## ⚠️ Important Platform & Security Warnings (Read Before Installing)
 
