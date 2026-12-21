@@ -1,6 +1,6 @@
 # Friend — AI for Everyone
 
-> **Your Cross-Platform Personal AI Assistant** — Created and developed by **Pranab Mukherjee**  
+> **Your Personal AI Assistant** — Created and developed by **Pranab Mukherjee**  
 > **Web App (No Install):** [friend-web.netlify.app](https://friend-web.netlify.app) · **Downloads:** [Latest Release (`releases/latest`)](https://github.com/Pranab-dev/friend-ai/releases/latest) · **Support:** `friend.supportmail@gmail.com`
 
 Friend started as a learning experiment in **MIT App Inventor** (`v1.01–v1.08`) and evolved into **Friend v2**—a full-stack, cross-platform AI assistant built with Python/FastAPI, PostgreSQL, multi-provider AI failover, and a unified Flutter client for Web, Android, Windows, macOS, Linux, and iOS.
