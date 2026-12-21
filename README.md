@@ -112,12 +112,12 @@ Friend is an independent student-built project and **does not use paid Apple/Mic
 
 ---
 
-## 🗺️ Planned
+## 🗺️ Roadmap
 
-- File Support (Photos, Camera, Files)
-- Live sessions with Friend
-- Custom user profile pictures
-- Google, Microsoft, and Apple OAuth sign-in options
+[x] File Support (Photos, Camera, Files)
+[x] Live sessions with Friend
+[ ] Custom user profile pictures
+[ ] Google, Microsoft, and Apple OAuth sign-in options
 
 ---
 
